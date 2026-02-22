@@ -6,7 +6,10 @@
 npx headers-check example.com
 ```
 
-That's it.
+That's it. Or run directly from GitHub:
+```bash
+npx github:kai-learner/headers-check example.com
+```
 
 ## Output
 
