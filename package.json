@@ -1,0 +1,37 @@
+{
+  "name": "headers-check",
+  "version": "1.0.0",
+  "description": "Instant security header audit for any URL. Run: npx headers-check example.com",
+  "main": "src/checker.js",
+  "bin": {
+    "headers-check": "bin/headers-check.js"
+  },
+  "scripts": {
+    "test": "node --test test/checker.test.js"
+  },
+  "keywords": [
+    "security",
+    "headers",
+    "csp",
+    "hsts",
+    "bug-bounty",
+    "audit",
+    "cli",
+    "devops",
+    "http",
+    "web-security"
+  ],
+  "author": "kai-learner",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kai-learner/headers-check.git"
+  },
+  "homepage": "https://github.com/kai-learner/headers-check#readme"
+}
